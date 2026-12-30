@@ -194,4 +194,4 @@ Type `report` in the **Java server terminal** to inspect the records in SQLite. 
 ## 👥 Contributors
 
 - [Chen Shor](https://github.com/shorChen5)
-- Idan Yacoby
+- [Idan Yacoby](https://github.com/Idan211)
